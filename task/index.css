@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.main-div {
+    width: 450px;
+    height: 450px;
+    background-color: black;
+    position: absolute;
+}
+
+.div-1 {
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    position: absolute;
+
+
+
+}
+
+.div-2 {
+    width: 50px;
+    height: 50px;
+    background-color: green;
+    position: absolute;
+
+
+
+}
+
+.div-3 {
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    position: absolute;
+
+
+}
+
+.div-4 {
+    width: 50px;
+    height: 50px;
+    background-color: fuchsia;
+    position: absolute;
+
+
+
+}

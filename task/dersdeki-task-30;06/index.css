@@ -1,0 +1,37 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    list-style: none;
+}
+
+header {
+    background-color: #004F44;
+}
+
+.header-container .navbar nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+header .header-container .navbar nav ul li a {
+    color: rgb(139, 26, 26);
+}
+
+body {
+    background-color: #004F44;
+}
+
+a {
+    text-decoration: none !important;
+
+}
+
+.container {
+    display: flex;
+}
+
+.container .left-div h1,
+p {
+    color: white;
+}
